@@ -72,6 +72,12 @@ cd client && npm run dev
 ### 4. Open
 Navigate to **http://localhost:5173**
 
+### 5. Stop and Close
+When you are done testing or working on the project:
+1. Go back to the frontend terminal and press **`Ctrl + C`**, then type **`Y`** to terminate.
+2. Go back to the backend terminal and press **`Ctrl + C`**, then type **`Y`** to terminate.
+3. Simply close the browser tabs!
+
 ## 📖 Documentation
 
 See [PROJECT_GUIDE.md](./PROJECT_GUIDE.md) for:
